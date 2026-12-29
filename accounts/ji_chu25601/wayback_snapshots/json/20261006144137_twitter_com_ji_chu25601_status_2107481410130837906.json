@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910629733785870336",
+    "conversation_id": "2107405365885481458",
+    "created_at": "2026-10-06T14:41:37.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T15:41:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107481410130837906"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1782645819965046784",
+          "start": 0,
+          "username": "MyBelovedOvO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107481410130837906",
+    "in_reply_to_user_id": "1782645819965046784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107405365885481458",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MyBelovedOvO 好臭啊(恼"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1793,
+        "media_key": "3_2107405349640937472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8B__8bIAA11Aj.jpg",
+        "width": 864
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910629733785870336",
+        "conversation_id": "2107405365885481458",
+        "created_at": "2026-10-06T14:41:37.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T15:41:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107481410130837906"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1782645819965046784",
+              "start": 0,
+              "username": "MyBelovedOvO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107481410130837906",
+        "in_reply_to_user_id": "1782645819965046784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107405365885481458",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MyBelovedOvO 好臭啊(恼"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107405349640937472"
+          ]
+        },
+        "author_id": "1782645819965046784",
+        "conversation_id": "2107405365885481458",
+        "created_at": "2026-10-06T09:39:27.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T10:39:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107405365885481458"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0eesOZroh9",
+              "end": 56,
+              "expanded_url": "https://x.com/MyBelovedOvO/status/2107405365885481458/photo/1",
+              "media_key": "3_2107405349640937472",
+              "start": 33,
+              "url": "https://t.co/0eesOZroh9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107405365885481458",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107405349640937472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 258,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "别人给你的钱有零有整不一定是因为那是他全部的钱，也有可能是因为… https://t.co/0eesOZroh9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T09:43:30.000Z",
+        "description": "欢迎互fo!",
+        "id": "1910629733785870336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107481410130837906",
+        "name": "精神活性物质",
+        "pinned_tweet_id": "2074992077231026593",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910629733785870336/1774513738",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060801794629062656/Mmf_CC7s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 371,
+          "following_count": 143,
+          "like_count": 115,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 732
+        },
+        "url": "",
+        "username": "ji_chu25601",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-23T05:41:10.000Z",
+        "description": "请君自便｜身份&坐标HK🇭🇰｜出厂日期2008.10.18｜精神疾病确认｜💊\n没有也不会有门槛｜请和我交朋友！求求你了！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link",
+                "end": 23,
+                "expanded_url": "https://ngl.link/",
+                "start": 0,
+                "url": "https://t.co/I4IHFhQo8j"
+              }
+            ]
+          }
+        },
+        "id": "1782645819965046784",
+        "is_identity_verified": false,
+        "location": "Causeway Bay, Hong Kong",
+        "most_recent_tweet_id": "2107462740814209188",
+        "name": "如同流星飞越山海🌟全世界最可爱的星酱",
+        "pinned_tweet_id": "2095993511200039058",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782645819965046784/1788555785",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1832400418087038979/-PB1aydX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 300,
+          "following_count": 142,
+          "like_count": 1283,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 684
+        },
+        "url": "https://t.co/I4IHFhQo8j",
+        "username": "MyBelovedOvO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

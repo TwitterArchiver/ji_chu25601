@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1910629733785870336",
+    "conversation_id": "2096620455947907190",
+    "created_at": "2026-10-29T19:11:56.000Z",
+    "display_text_range": [
+      27,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T20:11:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115884355554033934"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2115572041827168256",
+          "start": 0,
+          "username": "AliceAliceu9tg"
+        },
+        {
+          "end": 26,
+          "id": "2070320327276855296",
+          "start": 16,
+          "username": "sha923ovo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115884355554033934",
+    "in_reply_to_user_id": "2115572041827168256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115848803475706246",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AliceAliceu9tg @sha923ovo 你卖屁股染上病死的概率大一点记得让刁主席第一个上"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910629733785870336",
+        "conversation_id": "2096620455947907190",
+        "created_at": "2026-10-29T19:11:56.000Z",
+        "display_text_range": [
+          27,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T20:11:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115884355554033934"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2115572041827168256",
+              "start": 0,
+              "username": "AliceAliceu9tg"
+            },
+            {
+              "end": 26,
+              "id": "2070320327276855296",
+              "start": 16,
+              "username": "sha923ovo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115884355554033934",
+        "in_reply_to_user_id": "2115572041827168256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115848803475706246",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AliceAliceu9tg @sha923ovo 你卖屁股染上病死的概率大一点记得让刁主席第一个上"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2115572041827168256",
+        "conversation_id": "2096620455947907190",
+        "created_at": "2026-10-29T16:50:39.000Z",
+        "display_text_range": [
+          24,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T17:50:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115848803475706246"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1910629733785870336",
+              "start": 0,
+              "username": "ji_chu25601"
+            },
+            {
+              "end": 23,
+              "id": "2070320327276855296",
+              "start": 13,
+              "username": "sha923ovo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115848803475706246",
+        "in_reply_to_user_id": "1910629733785870336",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115820499637043661",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ji_chu25601 @sha923ovo 可能推特对你来说的作用就是这个了  吃药还没吃死你呢？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T09:43:30.000Z",
+        "description": "欢迎互fo!",
+        "id": "1910629733785870336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115884355554033934",
+        "name": "精神活性物质",
+        "pinned_tweet_id": "2074992077231026593",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910629733785870336/1774513738",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060801794629062656/Mmf_CC7s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 434,
+          "following_count": 150,
+          "like_count": 119,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 767
+        },
+        "url": "",
+        "username": "ji_chu25601",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-28T22:31:32.000Z",
+        "description": "随便玩玩",
+        "id": "2115572041827168256",
+        "is_identity_verified": false,
+        "location": "柬埔寨",
+        "most_recent_tweet_id": "2115848803475706246",
+        "name": "小林子",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115572041827168256/1793227990",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115577501103824897/7qkSOH9j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 0,
+          "like_count": 2,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 6
+        },
+        "url": "",
+        "username": "AliceAliceu9tg",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-26T01:39:02.000Z",
+        "description": "您好",
+        "id": "2070320327276855296",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2115875012192428124",
+        "name": "次泪ouo",
+        "pinned_tweet_id": "2096620455947907190",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070320327276855296/1784995197",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074072349318742016/85P-CWob_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 192,
+          "following_count": 29,
+          "like_count": 2600,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 26
+        },
+        "url": "",
+        "username": "sha923ovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
